@@ -1,0 +1,112 @@
+
+# ==========================================
+# Visual Studio generated files
+# ==========================================
+
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ipch/
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio build artifacts
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.pch
+*.idb
+*.ipch
+*.res
+*.recipe
+*.metagen
+*.lastbuildstate
+*.tlog/
+*.cache
+*.log
+
+# ==========================================
+# Visual Studio Code
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+
+# ==========================================
+# CMake / Make build artifacts
+# ==========================================
+
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Testing/
+
+# Uncomment if you don't want to track generated Makefiles
+# Makefile
+
+# ==========================================
+# C++ compiler artifacts
+# ==========================================
+
+*.gch
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+gmon.out
+
+# ==========================================
+# MPI / OpenMP generated files
+# ==========================================
+
+*.mpi.log
+*.omp.log
+mpi_output/
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+.directory
+
+# ==========================================
+# Other IDEs
+# ==========================================
+
+.idea/
